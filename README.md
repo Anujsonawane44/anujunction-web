@@ -9,7 +9,7 @@ A lightweight static site for Anu Junction's technology services and web applica
 - `favicon.svg` — site mark
 - `404.html`, `robots.txt`, `sitemap.xml` — basic site support files
 
-The site is intended to be served by Nginx from `/var/www/anujunction.in`. The source repository stays separate from the public document root so Git metadata is not served.
+The site is intended to be served by Nginx from `/var/www/anujunction-web`. The source repository stays separate from the public document root so Git metadata is not served.
 
 ## Contact
 
